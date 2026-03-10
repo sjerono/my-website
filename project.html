@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my projects</title>
+        <style>
+            body{
+                font-family: arial, sans-serif;
+                background-color: #f0f4f8;
+                text-align: center;
+                padding: 50px;
+            }
+            h1{
+                color: #333;
+                margin-bottom: 40px;
+            }
+            .project{
+                background-color: white;
+                border-radius: 10px;
+                display: inline-block;
+                width: 400px;
+                margin: 20px;
+                padding: 20px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+                text-align: center;
+            }
+            .project img{
+                width: 50%;
+                border-radius: 8px;
+                margin-bottom: 15px;
+            }
+            project h2{
+                margin-bottom: 10px;
+                color: #00bcd4;
+            }
+            .project p{
+                color: #555;
+                margin-bottom: 15px;
+            }
+            .project a{
+                text-decoration: none;
+                color: white;
+                background-color: #ff9800;
+                padding: 10px 20px;
+                border-radius: 5px;
+                font-weight: bold;
+            }
+             .project a:hover{
+                background-color: #e68900;
+             }
+             nav{
+                background-color: #00bcd4;
+                padding: 15px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+             }
+             .navbar{
+                list-style: none;
+                display: flex;
+                justify-content: center;
+                margin: 0;
+                padding: 0;
+             }
+             .navbar li{
+                margin: 0 60px;
+             }
+             .navbar li a{
+                text-decoration: none;
+                color: white;
+                font-weight: bold;
+                font-size: 18px;
+                transition: 0.3s;
+             }
+        </style>
+    </head>
+    <body>
+        <header>
+         <nav>
+            <ul class="navbar">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            <a href="skill.html">skill</a>
+            <a href="project.html">project</a>
+            </ul>
+            </nav>
+        </header>
+        <h1>My projects</h1>
+        <div class="todo app">
+            <img src="todo web.png" alt="to-to-list app screenshort">
+            <h2>to do list app</h2>
+            <p>a simple task manager built using html,css,
+                and javascript.user can add delete task dynamically</p>
+                <a href="todo.html" target="_blank">view project</a>
+        </div>
+                <br>
+                <div class="calculator app">
+                <img src="calculator.png" alt="calculator app screenshort">
+                <h2>calculator app</h2>
+                <p>a simple calculator built using html, css, and javascript.
+                     user can calculate and get a answer</p>
+                     <a href="calculator.html" target="_blank">view project</a>
+        </div>
+    </body>
+</html>
